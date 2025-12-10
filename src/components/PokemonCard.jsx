@@ -25,8 +25,8 @@ const PokemonCard = ({item}) => {
 	 <Card sx={{ width: 300, cursor: "pointer" }}>
       <CardMedia
         sx={{ height: 300, objectFit: "contain" }}
-        image={data?.sprites?.other["official-artwork"].front_default}
-        title={data.name}
+        image={data?.sprites?.other["official-artwork"]?.front_default}
+        title={data?.name}
       />
       <CardContent>
         <Typography gutterBottom variant="h5" component="div">
